@@ -1,6 +1,6 @@
 # BrickNet-Render · Agent 说明
 
-项目规范在 `../project-hub/AGENTS.md`，先读它。
+项目规范在 `../lego-dochub/AGENTS.md`，先读它。
 
 ## 职责
 - 渲染器：把 LDraw 装配体转成 Blender 场景并渲染。
